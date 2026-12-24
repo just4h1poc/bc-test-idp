@@ -1,8 +1,8 @@
 {
- "issuer": "https://just4h1poc.github.io/bc-test-idp",
- "authorization_endpoint": "https://just4h1poc.github.io/bc-test-idp/authorize.html",
- "token_endpoint": "https://just4h1poc.github.io/bc-test-idp/token",
- "jwks_uri": "https://just4h1poc.github.io/bc-test-idp/jwks.json",
+ "issuer": "https://zonduu.me/bc-test-idp",
+ "authorization_endpoint": "https://zonduu.me/bc-test-idp/authorize.html",
+ "token_endpoint": "https://zonduu.me/bc-test-idp/token",
+ "jwks_uri": "https://zonduu.me/bc-test-idp/jwks.json",
  "response_types_supported": [
   "id_token",
   "code",
