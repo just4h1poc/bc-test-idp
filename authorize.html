@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>bugcrowd research test IdP</title>
+<body style="font-family:sans-serif">
+<h3>Bugcrowd research test identity provider. Not a real identity provider; it signs nothing.</h3>
+<pre id="p"></pre>
+<script>
+const q = new URLSearchParams(location.search); const o = {};
+for (const [k,v] of q) o[k] = v;
+document.getElementById("p").textContent = JSON.stringify(o, null, 1);
+</script>

@@ -1,0 +1,35 @@
+{
+ "issuer": "https://just4h1poc.github.io/bc-test-idp",
+ "authorization_endpoint": "https://just4h1poc.github.io/bc-test-idp/authorize.html",
+ "token_endpoint": "https://just4h1poc.github.io/bc-test-idp/token",
+ "jwks_uri": "https://just4h1poc.github.io/bc-test-idp/jwks.json",
+ "response_types_supported": [
+  "id_token",
+  "code",
+  "id_token token"
+ ],
+ "response_modes_supported": [
+  "form_post",
+  "fragment",
+  "query"
+ ],
+ "subject_types_supported": [
+  "public"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ],
+ "scopes_supported": [
+  "openid",
+  "email",
+  "profile"
+ ],
+ "claims_supported": [
+  "sub",
+  "email",
+  "email_verified",
+  "name",
+  "preferred_username",
+  "upn"
+ ]
+}
